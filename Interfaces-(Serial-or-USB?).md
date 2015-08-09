@@ -6,7 +6,7 @@ The serial API seems a more natural choice, but the main drawback is that the se
 
 The USB API is more complex to use, but would allow to identify the port by an appropriated name (such as "Thymio II"). The Operating system uses a driver to make the "hard part" on the USB side and offers a simple serial interface, so it seems weird to do the same in our application. Additionally, having 2 systems (the OS driver and the app) talking to the same USB device does [not seem to be such a great idea](https://developer.chrome.com/apps/app_usb#caveats):
 
-> Caveats
+> **Caveats**
 >
 > Not all devices can be accessed through the USB API. In general, devices are not accessible because either the
 > Operating System's kernel or a native driver holds them off from user space code
